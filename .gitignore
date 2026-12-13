@@ -14,3 +14,10 @@ data/raw/*
 ros2_ws/build/
 ros2_ws/install/
 ros2_ws/log/
+# Python packaging junk
+*.egg-info/
+__pycache__/
+.pytest_cache/
+
+# generated outputs (re-create by running scripts/)
+data/samples/
